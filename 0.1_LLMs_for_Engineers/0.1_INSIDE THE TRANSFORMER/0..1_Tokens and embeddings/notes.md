@@ -86,3 +86,43 @@ BPE has learned the token `low` and can reuse it in all three words.
 | low    | low          | 1 token  |
 | lower  | low \| er    | 2 tokens |
 | lowest | low \| est   | 2 tokens |
+
+## First, what is a byte?
+
+A byte is a unit of digital information containing 8 bits.
+
+```
+1 byte = 8 bits
+```
+
+A single byte can represent 256 different values: **0 to 255**.
+
+Therefore, we can create a base vocabulary containing all 256 possible byte values.
+
+## UTF-8
+
+Unicode has predetermined code points for virtually all standardized writing characters and symbols used in human languages and digital text.
+
+For example:
+- English alphabets: A–Z, a–z
+- Indian scripts: Devanagari, Telugu, Kannada, Tamil, etc.
+- Other languages: Chinese, Japanese, Arabic, Greek, Russian, etc.
+- Numbers: 0–9 and other numeral systems
+- Punctuation: ., !, ?, @, #
+- Mathematical symbols: ∑, ∫, √, π
+- Currency symbols: ₹, $, €, £
+- Emojis: 😊, ❤️, 🚀
+- Special symbols: ©, ®, ™
+
+### A few actual Unicode assignments
+
+| Character | Code point |
+|-----------|------------|
+| A         | U+0041     |
+| Z         | U+005A     |
+| अ         | U+0905     |
+| క         | U+0C15     |
+| க         | U+0B95     |
+| π         | U+03C0     |
+| ₹         | U+20B9     |
+| 😊        | U+1F60A    |
